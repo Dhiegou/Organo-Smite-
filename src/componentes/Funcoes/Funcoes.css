@@ -1,0 +1,19 @@
+.funcao {
+    text-align: center;
+    padding: 32px;
+
+    & h3 {
+        font-size: 32px;
+        border-bottom: 4px solid;
+        color: #001413;
+        display: inline-block;
+        padding-bottom: 8px;
+    }
+
+    & .funcoes {
+        display: flex;
+        justify-content: space-around;
+        margin-top: 32px;
+        flex-wrap: wrap;
+    }
+}
